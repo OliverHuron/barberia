@@ -1,0 +1,24 @@
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+
+# Modelos y audio descargados
+models/
+*.onnx
+*.wav
+*.mp3
+
+# Sistema
+.DS_Store
+Thumbs.db
